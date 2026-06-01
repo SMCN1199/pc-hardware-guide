@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Hardware for Beginners</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --accent-color: #2a9d8f;
+            --card-bg: #ffffff;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+        background-color: #ffffff;
+        padding: 15px;
+        box-sizing: border-box;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h2 {
+            margin-top: 0;
+            color: var(--accent-color);
+            font-size: 1.4rem;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 0.5rem;
+        }
+
+        .card-content p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e76f51;
+            color: white;
+            padding: 0.2rem 0.6rem;
+            font-size: 0.8rem;
+            border-radius: 4px;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #264653;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+    </head>
+    <body>
+
+        <header style="position: relative; background-color: #264653; color: white; text-align: center; padding: 2rem 1rem;">
+
+        <!-- Menu Navigasi di sebelah kiri atas -->
+        <nav style="position: absolute; top: 15px; left: 20px; display: flex; gap: 15px;">
+        <a href="index.html" style="color: white; text-decoration: none; font-weight: bold; font-size: 0.95rem; opacity: 0.8;">Home</a>
+        <a href="about.html" style="color: white; text-decoration: none; font-weight: bold; font-size: 0.95rem; opacity: 0.8;">About Me</a>
+        </nav>
+
+        <h1 style="margin: 0; font-size: 2.5rem;">About PC Hardware</h1>
+        <p style="margin: 0.5rem 0 0 0; opacity: 0.9;">Your easy guide to understanding parts of the PC</p>
+        </header>
+
+        <div class="container">
+        <div class="grid">
+
+        <div class="card">
+        <img src="CPU.png" alt="CPU">
+        <div class="card-content">
+        <h2>CPU (The Brain)</h2>
+        <p>The Central Processing Unit is the main brain of your computer. Every time you click, type, or open a program, this little chip is doing the heavy thinking and calculations behind the scenes.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="gpu.jpg" alt="GPU">
+        <div class="card-content">
+        <h2>GPU / Graphics Card (The Artist)</h2>
+        <p>The Graphics Processing Unit handles everything you see on your screen. If you love playing video games, watching high-definition movies, or editing videos, the GPU does all the heavy lifting to make images look beautiful and smooth.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="mobo.png" alt="Motherboard">
+        <div class="card-content">
+        <h2>Motherboard (The Spine)</h2>
+        <p>Think of the motherboard as the big communication highway. It is a large circuit board where all other parts (CPU, RAM, GPU) plug in so they can talk to each other and work together.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="ram.jpg" alt="RAM">
+        <div class="card-content">
+        <h2>RAM (The Short-Term Memory)</h2>
+        <p>Random Access Memory holds the data your computer needs right now. For example, open internet tabs and running apps are stored here. The more RAM you have, the more apps you can open at the same time without the PC slowing down.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="ssd.webp" alt="SSD">
+        <div class="card-content">
+        <h2>SSD / Storage (The Long-Term Memory)</h2>
+        <p>Unlike RAM, a Solid State Drive stores your files forever—even when the computer is turned off. This is where your photos, games, and Windows operating system live. SSDs are super fast, so your PC turns on in seconds!</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="psu.png" alt="Power Supply">
+        <div class="card-content">
+        <span class="badge">Essential Extra</span>
+        <h2>PSU / Power Supply (The Heart)</h2>
+        <p>The Power Supply Unit takes electricity from your wall outlet and safely pumps it to all the other components. Without a good heart, the computer won't get the clean energy it needs to run.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="pcTower.webp" alt="PC Case">
+        <div class="card-content">
+        <h2>PC Case / Tower (The House)</h2>
+        <p>The case holds all your parts safely in one place. They come in three main sizes:</p>
+        <ul>
+            <li><strong>Full Tower:</strong> Huge, lots of space for upgrades.</li>
+            <li><strong>Mid Tower:</strong> The standard size that fits most desks.</li>
+            <li><strong>Mini-ITX:</strong> Tiny and compact, perfect for small spaces.</li>
+        </ul>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="fanPc.jpeg" alt="Cooling Fan">
+        <div class="card-content">
+        <h2>Fans & Coolers (The AC Unit)</h2>
+        <p>Computer parts get very hot when they work hard. Fans and heatsinks blow the hot air out and pull cool air in, keeping the computer from overheating and melting itself.</p>
+        </div>
+        </div>
+
+        <div class="card">
+        <img src="monitor.jpg" alt="Monitor">
+        <div class="card-content">
+        <h2>Monitor (The Window)</h2>
+        <p>The screen that lets you see what is happening inside the computer. It translates all the math done by the CPU and GPU into images, videos, and text that you can actually understand.</p>
+        </div>
+        </div>
+
+        </div>
+        </div>
+
+        <footer>
+        <p>&copy; 2026 PC Hardware for Beginners Guide. Keep it simple!</p>
+        </footer>
+
+    </body>
+</html>
